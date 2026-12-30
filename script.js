@@ -25,5 +25,5 @@ async function enviar(){
   if(arquivo){
     alert('Vou abrir seu WhatsApp, é só você anexar o print lá na conversa ♥');
   }
-  window.open('https://wa.me/11985638818?text=' + encodeURIComponent(msg), '_blank');
+  window.open('https://wa.me/5511985638818?text=' + encodeURIComponent(msg), '_blank');
 }
